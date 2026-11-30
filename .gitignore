@@ -1,0 +1,26 @@
+# Simplicity Studio / GNU ARM build tree (object files, makefiles, intermediates)
+GNU ARM*/
+
+# Intermediate / object artifacts
+*.o
+*.d
+*.lst
+*.map
+*.axf
+
+# IDE / local metadata
+*.launch
+.metadata/
+RemoteSystemsTempFiles/
+
+# Archives and OS junk
+*.zip
+*.tar
+*.tar.gz
+*.rar
+.DS_Store
+Thumbs.db
+
+# Keep release firmware images under firmware/
+!firmware/
+!firmware/**

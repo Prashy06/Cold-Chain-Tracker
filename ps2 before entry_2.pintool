@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="ASCII"?>
+<device:XMLDevice xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:device="http://www.silabs.com/ss/hwconfig/document/device.ecore" name="pin_tool.siwg917m111mgtba" partId="mcu.arm.wfm.siwg917m111mgtba" contextId="com.silabs.sdk.stack.sisdk:2025.6.3._-739716924">
+  <mode name="DefaultMode">
+    <property object="ADC_CH1" propertyId="ABModule.selectedRequirement" value="adc_ch1%T%SL_ADC_CH1%T%sl_si91x_adc_init_channel_1_config.h"/>
+    <property object="ADC_CH1" propertyId="ABPeripheral.included" value="true"/>
+    <property object="DefaultMode" propertyId="mode.diagramLocation" value="100, 100"/>
+    <property object="GPIO_25" propertyId="pin.name" value=""/>
+    <property object="GPIO_25" propertyId="pin.reserve" value="Reserved"/>
+    <property object="PORTIO" propertyId="portio.adc.enable.adcp1" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.adc.location.adcp1" value="18"/>
+    <property object="PORTIO" propertyId="portio.uart1.enable.rx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.uart1.enable.tx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.ulp_i2c.enable.scl" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.ulp_i2c.enable.sda" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.ulp_i2c.location.scl" value="2"/>
+    <property object="PORTIO" propertyId="portio.ulp_i2c.location.sda" value="6"/>
+    <property object="UART1" propertyId="ABModule.selectedRequirement" value="uart1%T%SL_UART1%T%sl_si91x_uart_common_config.h"/>
+    <property object="UART1" propertyId="ABPeripheral.included" value="true"/>
+    <property object="ULP_I2C" propertyId="ABModule.selectedRequirement" value="ulp_i2c%T%SL_ULP_I2C%T%sl_si91x_i2c_init_i2c2_config.h"/>
+    <property object="ULP_I2C" propertyId="ABPeripheral.included" value="true"/>
+  </mode>
+  <modeTransition>
+    <property object="RESET &#x2192; DefaultMode" propertyId="modeTransition.source" value="RESET"/>
+    <property object="RESET &#x2192; DefaultMode" propertyId="modeTransition.target" value="DefaultMode"/>
+  </modeTransition>
+</device:XMLDevice>
+
+

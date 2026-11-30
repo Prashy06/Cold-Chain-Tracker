@@ -1,0 +1,63 @@
+# Silicon Labs Project Configuration Tools: slcp, v0, Component selection file.
+project_name: ps2_before_entry_2
+label: ps2 before entry_2
+description: |
+  Demonstrates how to create an empty configuration that can be used as a starting point to add components and functionality.
+category: Example|Platform
+filter:
+- name: Device Type
+  value: [SoC]
+- name: MCU
+  value: [32-bit MCU]
+- name: Project Difficulty
+  value: [Beginner]
+package: platform
+quality: production
+readme:
+- {path: readme.md}
+- {path: readme.md}
+source:
+- {path: app.c}
+include:
+- path: .
+  file_list:
+  - {path: app.h}
+sdk: {id: simplicity_sdk, version: 2025.6.3}
+toolchain_settings:
+- {value: -Wall -Werror, option: gcc_compiler_option}
+component:
+- {from: wiseconnect3_sdk, id: SIWG917M111MGTBA}
+- instance: [channel_1]
+  from: wiseconnect3_sdk
+  id: adc_instance
+- {from: wiseconnect3_sdk, id: brd2605a}
+- {from: wiseconnect3_sdk, id: bsd_socket}
+- {from: wiseconnect3_sdk, id: dst_ulp_component}
+- {from: wiseconnect3_sdk, id: wakeup_source_config}
+- instance: [i2c2]
+  from: wiseconnect3_sdk
+  id: i2c_instance
+- {from: wiseconnect3_sdk, id: mqtt}
+- {from: wiseconnect3_sdk, id: network_manager}
+- {from: wiseconnect3_sdk, id: si91x_memory_default_config}
+- {from: wiseconnect3_sdk, id: sl_si70xx}
+- {from: wiseconnect3_sdk, id: sl_si91x_internal_stack}
+- {from: wiseconnect3_sdk, id: sli_wifi}
+- {from: wiseconnect3_sdk, id: sl_si91x_nvm3}
+- {from: wiseconnect3_sdk, id: sl_uart}
+- {from: wiseconnect3_sdk, id: sleeptimer_si91x}
+- {from: wiseconnect3_sdk, id: syscalls}
+- {id: cmsis_rtos2_headers}
+- {id: freertos}
+- {id: nvm3_lib}
+- {id: sl_main}
+define:
+- {name: SLI_SI91X_EMPTY_PROJECT}
+ui_hints:
+  highlight:
+  - {path: readme.md, focus: true}
+sdk_extension:
+- {id: wiseconnect3_sdk, version: 3.5.2}
+post_build:
+- {path: ps2 before entry_2.slpb}
+

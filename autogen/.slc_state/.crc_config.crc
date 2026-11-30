@@ -1,0 +1,16 @@
+#CRC Codes for initially generated config files -- do not modify!
+sl_core_config.h=-119586893
+sl_main_start_task_config.h=-1054800951
+sl_memory_manager_config.h=372791543
+sl_net_default_values.h=-2060976431
+sl_si91x_adc_common_config.h=-954095952
+sl_si91x_adc_init_ADC_config.h=-22717380
+sl_si91x_adc_init_Harish_config.h=343516588
+sl_si91x_adc_init_channel_1_config.h=1708975729
+sl_si91x_i2c_init_i2c0_config.h=-1113255343
+sl_si91x_si70xx_config.h=182692244
+sl_si91x_sysrtc_config.h=1069877045
+sl_si91x_uart_common_config.h=-982088273
+sl_si91x_uart_config.h=-1137712323
+sl_sleeptimer_config.h=1360009810
+sl_wifi_region_db_config.h=1034858432
